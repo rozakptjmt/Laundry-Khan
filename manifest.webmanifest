@@ -1,0 +1,26 @@
+{
+  "name": "Laundry Khan",
+  "short_name": "Laundry Khan",
+  "description": "Laundry kiloan & satuan dengan pickup dan antar gratis. Hitung estimasi, pesan pickup, dan cek status cucian.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0A4DB3",
+  "categories": ["business", "lifestyle"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Pesan Pickup", "short_name": "Pickup", "url": "./index.html?source=shortcut#pesan", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Cek Status", "short_name": "Cek Status", "url": "./index.html?source=shortcut#cek-status", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Kasir (Staf)", "short_name": "Kasir", "url": "./staff.html?tab=kasir", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Antrean Produksi (Staf)", "short_name": "Antrean", "url": "./staff.html?tab=antrean", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo Laundry Khan">
+  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#DCE6F5" stroke-width="2"/>
+  <rect x="30" y="22" width="60" height="60" rx="10" fill="#0A4DB3"/>
+  <rect x="30" y="22" width="60" height="14" rx="10" fill="#0B2A5B"/>
+  <rect x="30" y="30" width="60" height="6" fill="#0B2A5B"/>
+  <circle cx="42" cy="29" r="2.6" fill="#FFC107"/><circle cx="50" cy="29" r="2.6" fill="#EAF3FF"/>
+  <circle cx="60" cy="59" r="19" fill="#EAF3FF"/><circle cx="60" cy="59" r="14" fill="#6FA8FF"/>
+  <path d="M46 60c5-5 9 5 14 0s9 5 14 0v13a14 14 0 0 1-28 0z" fill="#0A4DB3" opacity=".85"/>
+  <circle cx="101" cy="30" r="4" fill="#6FA8FF"/><circle cx="19" cy="42" r="3" fill="#6FA8FF"/><circle cx="25" cy="30" r="2" fill="#6FA8FF"/>
+  <path d="M14 92c14-12 26 6 46-2s32-14 46-2" fill="none" stroke="#0A4DB3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M26 102c12-6 22 3 34 0s22-6 34 0" fill="none" stroke="#6FA8FF" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Laundry Khan — Laundry Kiloan & Satuan, Pickup & Antar Gratis</title>
+  <meta name="description" content="Laundry Khan: laundry kiloan dan satuan dengan pickup & antar gratis. Hitung estimasi biaya, pesan pickup, dan lacak status cucian dari HP Anda.">
+  <meta name="theme-color" content="#0A4DB3">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Laundry Khan">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#konten-utama">Lewati ke konten</a>
+<div id="offline-bar" class="offline-bar" role="status" hidden>Anda sedang offline, menampilkan data terakhir</div>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="container topbar-in">
+    <div class="topbar-items" id="topbar-items">
+      <span><span data-i="truck"></span>Pickup &amp; Antar Gratis</span>
+      <span><span data-i="zap"></span>Ekspres 24 Jam</span>
+      <span><span data-i="leaf"></span>Ramah Lingkungan</span>
+    </div>
+    <a id="topbar-wa" href="#kontak" class="topbar-wa"><span data-i="phone-call"></span><span class="tnum">WhatsApp</span></a>
+  </div>
+</div>
+
+<!-- Navbar -->
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a href="#beranda" class="brand">
+      <img src="assets/logo.svg" alt="Logo Laundry Khan" width="44" height="44">
+      <span class="brand-t"><strong id="brand-name">Laundry Khan</strong><small id="brand-tag">LAUNDRY KILOAN &amp; SATUAN</small></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Navigasi utama">
+      <a href="#beranda" data-sec="beranda">Beranda</a>
+      <a href="#layanan" data-sec="layanan">Layanan</a>
+      <a href="#harga" data-sec="harga">Harga</a>
+      <a href="#cara-kerja" data-sec="cara-kerja">Cara Kerja</a>
+      <a href="#tentang" data-sec="tentang">Tentang</a>
+      <a href="#kontak" data-sec="kontak">Kontak</a>
+      <span class="menu-line" id="menu-line" aria-hidden="true"></span>
+    </nav>
+    <div class="nav-act">
+      <button type="button" class="btn btn-ghost btn-install" id="btn-install-nav" hidden><span data-i="smartphone"></span><span>Pasang Aplikasi</span></button>
+      <a href="#pesan" class="btn btn-primary" data-track="Tombol_Pesan"><span>Pesan Pickup</span></a>
+      <button type="button" class="btn-burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer"><span data-i="menu"></span></button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#harga">Harga</a>
+    <a href="#cara-kerja">Cara Kerja</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
+    <button type="button" class="btn btn-ghost" id="btn-install-drawer" hidden><span data-i="smartphone"></span><span>Pasang Aplikasi</span></button>
+  </div>
+</header>
+
+<main id="konten-utama">
+  <!-- HERO -->
+  <section id="beranda" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="open-badge" id="open-badge" data-tip="Jam operasional mengikuti pengaturan outlet"><span class="dot"></span><span id="open-text">Memuat jam buka…</span></div>
+        <h1 class="display" id="hero-title">
+          <span id="hero-a">Pakaian Selalu</span>
+          <span class="rot" id="rot-word" aria-live="polite">Bersih,</span>
+          <span id="hero-b">Hidup Lebih Segar!</span>
+        </h1>
+        <p class="lead" id="hero-sub">Layanan laundry kiloan dan satuan dengan perawatan higienis, pewangi tahan lama, serta antar-jemput gratis ke rumah Anda.</p>
+        <div class="hero-cta">
+          <a href="#pesan" class="btn btn-primary btn-lg" data-track="Tombol_Pesan"><span>Pesan Pickup</span><span data-i="arrow-right"></span></a>
+          <a href="#cara-kerja" class="btn btn-outline btn-lg"><span data-i="play-circle"></span><span>Cara Kerja</span></a>
+        </div>
+        <ul class="hero-feats" id="hero-feats"></ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-blob"></div>
+        <svg viewBox="0 0 420 380" class="hero-svg" role="img" aria-label="Ilustrasi mesin cuci dan pakaian bersih">
+          <ellipse cx="210" cy="340" rx="170" ry="18" fill="#0B2A5B" opacity=".08"/>
+          <rect x="92" y="40" width="236" height="290" rx="28" fill="#fff" stroke="#DCE6F5" stroke-width="3"/>
+          <rect x="92" y="40" width="236" height="58" rx="28" fill="#0A4DB3"/><rect x="92" y="70" width="236" height="28" fill="#0A4DB3"/>
+          <circle cx="132" cy="70" r="9" fill="#FFC107"/><circle cx="162" cy="70" r="9" fill="#EAF3FF"/>
+          <rect x="228" y="62" width="76" height="16" rx="8" fill="#EAF3FF"/>
+          <circle cx="210" cy="212" r="84" fill="#EAF3FF" stroke="#0A4DB3" stroke-width="10"/>
+          <circle cx="210" cy="212" r="64" fill="#6FA8FF"/>
+          <g class="drum"><path d="M150 212c20-20 40 20 60 0s40 20 60 0v34a60 60 0 0 1-120 0z" fill="#0A4DB3" opacity=".85"/></g>
+          <circle cx="342" cy="84" r="14" fill="#6FA8FF"/><circle cx="64" cy="120" r="10" fill="#6FA8FF"/><circle cx="82" cy="78" r="6" fill="#6FA8FF"/>
+          <path d="M20 300c34-28 70 14 120-4s80-34 120-4 80 22 140-2" fill="none" stroke="#0A4DB3" stroke-width="10" stroke-linecap="round" opacity=".9"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Cek status mini -->
+    <div class="container" id="cek-status">
+      <div class="tracker card">
+        <div class="tracker-h">
+          <span class="circ"><span data-i="package-search"></span></span>
+          <div><h2 class="title">Lacak Status Cucian</h2><p class="muted sm">Pantau progres cucian langsung tanpa perlu telepon kasir</p></div>
+        </div>
+        <form id="track-form" class="tracker-form" novalidate>
+          <div class="field grow">
+            <label for="track-q" class="sr">No. HP atau No. Nota</label>
+            <div class="input-icon"><span data-i="search"></span><input id="track-q" type="text" inputmode="text" autocomplete="off" placeholder="No. HP atau No. Nota (contoh: LK-20261219-001)"></div>
+          </div>
+          <button class="btn btn-primary" type="submit"><span>Cek Status</span></button>
+        </form>
+        <p class="err" id="track-err" role="alert" hidden></p>
+        <div id="track-out" class="track-out" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYANAN -->
+  <section id="layanan" class="sec reveal">
+    <div class="container">
+      <header class="sec-h"><h2 class="headline">Layanan Kami</h2><i class="bar"></i><p class="muted">Pilih layanan yang cocok. Klik kartu untuk melihat detail dan harga mulai dari.</p></header>
+      <div class="grid3" id="svc-grid"></div>
+    </div>
+  </section>
+
+  <!-- KALKULATOR -->
+  <section id="kalkulator" class="sec sec-sky reveal" data-widget="kalkulator">
+    <div class="container narrow">
+      <header class="sec-h"><h2 class="headline">Hitung Estimasi Biaya</h2><i class="bar"></i><p class="muted">Pilih layanan, kecepatan, dan jumlahnya. Total muncul seketika.</p></header>
+      <div class="card calc" id="calc"></div>
+    </div>
+  </section>
+
+  <!-- HARGA -->
+  <section id="harga" class="sec reveal">
+    <div class="container price-grid">
+      <div class="price-side">
+        <span class="gold-badge">Harga Terbaik</span>
+        <h2 class="headline">Daftar Harga</h2>
+        <p class="muted">Harga di sini sama persis dengan harga di kasir. Pilih kecepatan untuk menyorot kolomnya.</p>
+        <div class="tabs" role="tablist" aria-label="Kecepatan layanan" id="price-tabs">
+          <button role="tab" class="tab on" data-sp="Reguler" aria-selected="true">Reguler</button>
+          <button role="tab" class="tab" data-sp="Ekspres" aria-selected="false">Ekspres</button>
+          <button role="tab" class="tab" data-sp="Premium" aria-selected="false">Premium</button>
+        </div>
+        <div class="field"><label for="price-q" class="sr">Cari item</label>
+          <div class="input-icon"><span data-i="search"></span><input id="price-q" type="search" placeholder="Cari item, mis. kemeja"></div></div>
+        <p class="muted sm">Premium = layanan hari yang sama, sesuai antrean. Harga final menyesuaikan hasil timbang dan kondisi pakaian.</p>
+      </div>
+      <div class="price-tbl card">
+        <div class="tbl-wrap"><table id="price-table" class="tbl" data-sp="Reguler"><thead></thead><tbody></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA KERJA -->
+  <section id="cara-kerja" class="sec sec-sky reveal">
+    <div class="container">
+      <header class="sec-h"><h2 class="headline">Cara Kerja</h2><i class="bar"></i><p class="muted">Empat langkah mudah. Klik langkah untuk melihat estimasi waktunya.</p></header>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section id="promo" class="promo reveal" data-widget="promo" hidden>
+    <div class="container promo-in">
+      <div class="promo-t"><p class="promo-k" id="promo-judul"></p><h2 id="promo-teks"></h2><p id="promo-cd" class="cd" aria-live="off"></p></div>
+      <div class="promo-code"><span class="code tnum" id="promo-kode"></span><button class="btn btn-gold" id="promo-copy" type="button"><span data-i="copy"></span><span>Salin Kode</span></button></div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section id="keunggulan" class="sec reveal">
+    <div class="container">
+      <header class="sec-h"><h2 class="headline">Kenapa Laundry Khan</h2><i class="bar"></i><p class="muted">Sentuh atau klik lencana untuk melihat penjelasannya.</p></header>
+      <ul class="badges" id="badges"></ul>
+      <div class="badge-info" id="badge-info" role="status" aria-live="polite" hidden></div>
+    </div>
+  </section>
+
+  <!-- KUIS -->
+  <section id="kuis" class="sec sec-sky reveal" data-widget="kuis">
+    <div class="container narrow">
+      <header class="sec-h"><h2 class="headline">Bingung Pilih Layanan?</h2><i class="bar"></i><p class="muted">Jawab 3 pertanyaan singkat, kami bantu pilihkan.</p></header>
+      <div class="card quiz" id="quiz"></div>
+    </div>
+  </section>
+
+  <!-- SEBELUM SESUDAH -->
+  <section id="hasil" class="sec reveal" data-widget="sebelum_sesudah" hidden>
+    <div class="container narrow">
+      <header class="sec-h"><h2 class="headline">Lihat Hasilnya</h2><i class="bar"></i><p class="muted">Geser untuk membandingkan sebelum dan sesudah.</p></header>
+      <div id="ba"></div>
+    </div>
+  </section>
+
+  <!-- TENTANG + STATISTIK -->
+  <section id="tentang" class="sec sec-sky reveal">
+    <div class="container narrow">
+      <header class="sec-h"><h2 class="headline" id="tentang-judul">Tentang Laundry Khan</h2><i class="bar"></i></header>
+      <p class="about" id="tentang-isi"></p>
+      <ul class="stats" id="stats" data-widget="statistik" hidden></ul>
+      <p class="muted sm center" id="stats-note"></p>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section id="testimoni" class="sec reveal" data-widget="testimoni">
+    <div class="container">
+      <header class="sec-h"><h2 class="headline">Kata Pelanggan</h2><i class="bar"></i></header>
+      <div class="filters" id="testi-filter"></div>
+      <div class="carousel">
+        <button class="car-btn" id="car-prev" aria-label="Sebelumnya" type="button"><span data-i="chevron-left"></span></button>
+        <div class="car-track" id="car-track" tabindex="0" aria-label="Daftar testimoni"></div>
+        <button class="car-btn" id="car-next" aria-label="Berikutnya" type="button"><span data-i="chevron-right"></span></button>
+      </div>
+      <p class="center"><button class="btn btn-outline" id="btn-ulas" type="button"><span>Tulis Ulasan</span></button></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="sec sec-sky reveal" data-widget="faq">
+    <div class="container narrow">
+      <header class="sec-h"><h2 class="headline">Pertanyaan Umum</h2><i class="bar"></i></header>
+      <div class="field"><label for="faq-q" class="sr">Cari pertanyaan</label><div class="input-icon"><span data-i="search"></span><input id="faq-q" type="search" placeholder="Cari pertanyaan…"></div></div>
+      <div id="faq-list" class="faq"></div>
+      <p class="center"><a class="btn btn-outline" id="faq-wa" href="#" target="_blank" rel="noopener" data-track="Tombol_WA"><span data-i="message-circle"></span><span>Belum terjawab? Tanya via WhatsApp</span></a></p>
+    </div>
+  </section>
+
+  <!-- PESAN PICKUP -->
+  <section id="pesan" class="sec reveal">
+    <div class="container narrow">
+      <header class="sec-h"><h2 class="headline">Pesan Pickup</h2><i class="bar"></i><p class="muted">Isi data berikut, kurir kami akan menjemput cucian Anda.</p></header>
+      <form id="pickup-form" class="card form" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="pf-nama">Nama</label><input id="pf-nama" name="nama" autocomplete="name" required><p class="err" data-for="nama"></p></div>
+          <div class="field"><label for="pf-hp">Nomor HP / WhatsApp</label><input id="pf-hp" name="hp" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" required><p class="err" data-for="hp"></p></div>
+          <div class="field full"><label for="pf-alamat">Alamat penjemputan</label><textarea id="pf-alamat" name="alamat" rows="2" autocomplete="street-address" required></textarea><p class="err" data-for="alamat"></p></div>
+          <div class="field"><label for="pf-layanan">Jenis layanan</label><select id="pf-layanan" name="layanan"></select></div>
+          <div class="field"><label for="pf-kec">Kecepatan</label>
+            <select id="pf-kec" name="kecepatan"><option>Reguler</option><option>Ekspres</option><option>Premium</option></select></div>
+          <div class="field"><label for="pf-tgl">Tanggal jemput</label><input id="pf-tgl" name="tanggal" type="date" required><p class="err" data-for="tanggal"></p></div>
+          <div class="field"><label for="pf-promo">Kode promo (opsional)</label><input id="pf-promo" name="promo" autocapitalize="characters"></div>
+          <div class="field full"><label for="pf-cat">Catatan (opsional)</label><input id="pf-cat" name="catatan" maxlength="200" placeholder="Mis. ada noda di kemeja putih"></div>
+          <div class="hp-trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        </div>
+        <button class="btn btn-primary btn-lg block" type="submit" id="pf-submit"><span>Kirim Pesanan</span><span data-i="arrow-right"></span></button>
+        <p class="muted sm center">Dengan memesan, Anda setuju data dipakai untuk memproses penjemputan.</p>
+      </form>
+      <div class="card done" id="pickup-done" hidden></div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" id="kontak">
+  <div class="container foot-grid">
+    <div>
+      <div class="brand brand-w"><img src="assets/logo.svg" alt="" width="44" height="44"><span class="brand-t"><strong id="f-nama">Laundry Khan</strong></span></div>
+      <p id="f-info" class="foot-p">Layanan laundry kiloan dan satuan dengan pickup &amp; antar gratis.</p>
+      <div class="social" id="f-social"></div>
+    </div>
+    <div><h3>Tautan Cepat</h3><ul><li><a href="#beranda">Beranda</a></li><li><a href="#harga">Harga</a></li><li><a href="#cara-kerja">Cara Kerja</a></li><li><a href="#pesan">Pesan Pickup</a></li><li><a href="#cek-status">Cek Status</a></li></ul></div>
+    <div><h3>Layanan</h3><ul id="f-layanan"></ul></div>
+    <div><h3>Kontak</h3><ul class="contact" id="f-kontak"></ul><p class="foot-p" id="f-jam"></p></div>
+  </div>
+  <div class="foot-bot container"><span id="f-copy">© Laundry Khan</span><span><a href="staff.html">Masuk Staf</a></span></div>
+</footer>
+
+<!-- Elemen melayang -->
+<div class="wa-float" id="wa-float" data-widget="wa_melayang">
+  <div class="wa-bubble" id="wa-bubble" hidden></div>
+  <a class="wa-btn" id="wa-btn" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp" data-track="Tombol_WA"><span data-i="message-circle"></span></a>
+</div>
+<button class="to-top" id="to-top" type="button" aria-label="Kembali ke atas" hidden><span data-i="arrow-up"></span></button>
+
+<!-- Banner pasang aplikasi -->
+<div class="install-banner" id="install-banner" role="dialog" aria-label="Pasang aplikasi" hidden>
+  <img src="assets/icon-192.png" alt="" width="44" height="44">
+  <p id="install-msg">Pasang aplikasi di HP Anda</p>
+  <button class="btn btn-primary" id="install-go" type="button">Pasang</button>
+  <button class="btn btn-ghost" id="install-later" type="button">Nanti</button>
+</div>
+
+<!-- Bottom nav (mode aplikasi, layar sempit) -->
+<nav class="bottom-nav" id="bottom-nav" aria-label="Navigasi aplikasi">
+  <a href="#beranda"><span data-i="house"></span><small>Beranda</small></a>
+  <a href="#layanan"><span data-i="shirt"></span><small>Layanan</small></a>
+  <a href="#kalkulator"><span data-i="calculator"></span><small>Hitung</small></a>
+  <a href="#cek-status"><span data-i="package-search"></span><small>Cek Status</small></a>
+</nav>
+
+<!-- Modal generik -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-x" type="button" data-close aria-label="Tutup"><span data-i="x"></span></button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript><p style="padding:16px;text-align:center">Aktifkan JavaScript untuk memakai kalkulator, cek status, dan pesan pickup. Hubungi kami via WhatsApp bila perlu.</p></noscript>
+
+<script src="js/icons.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Panel Staf — Laundry Khan</title>
+  <meta name="theme-color" content="#0B2A5B">
+  <meta name="robots" content="noindex">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/staff.css">
+</head>
+<body class="staff">
+<div id="offline-bar" class="offline-bar" role="status" hidden>Anda sedang offline. Panel staf membutuhkan internet.</div>
+
+<!-- Login -->
+<section id="login" class="login">
+  <div class="card login-box">
+    <img src="assets/logo.svg" alt="Logo Laundry Khan" width="72" height="72">
+    <h1 class="headline" style="font-size:24px;line-height:32px">Panel Staf Laundry Khan</h1>
+    <p class="muted sm">Masuk dengan akun Google yang sudah didaftarkan Owner.</p>
+    <div id="g-btn" style="min-height:44px"></div>
+    <p class="err" id="login-err" role="alert"></p>
+    <a class="btn btn-ghost btn-sm" href="index.html">← Kembali ke website</a>
+  </div>
+</section>
+
+<!-- Aplikasi -->
+<div id="app" class="app" hidden>
+  <aside class="side" id="side">
+    <div class="side-top"><img src="assets/logo.svg" alt="" width="40" height="40"><div><strong>Laundry Khan</strong><small id="who">—</small></div></div>
+    <nav id="tabs" class="tabs-v" aria-label="Menu staf"></nav>
+    <div class="side-bot">
+      <button class="btn btn-ghost btn-sm" id="theme" type="button"><span data-i="moon"></span><span>Tema</span></button>
+      <button class="btn btn-ghost btn-sm" id="logout" type="button"><span data-i="log-out"></span><span>Keluar</span></button>
+    </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <section id="v-kasir" class="view" hidden></section>
+    <section id="v-antrean" class="view" hidden></section>
+    <section id="v-dashboard" class="view" hidden></section>
+    <section id="v-admin" class="view" hidden></section>
+  </main>
+</div>
+
+<div class="modal" id="modal" hidden><div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-x" type="button" data-close aria-label="Tutup"><span data-i="x"></span></button><div id="modal-body"></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<div id="nota-print" class="nota-print" aria-hidden="true"></div>
+
+<script src="js/icons.js"></script>
+<script src="js/config.js"></script>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
+<script src="js/staff.js" defer></script>
+</body>
+</html>
